@@ -32,7 +32,7 @@ export function Header({ eventCount, nakedEyeCount, loading, error }: HeaderProp
         </div>
         <div>
           <div style={{ fontSize: 17, fontWeight: 700, letterSpacing: '-0.02em', color: '#e8eaf6' }}>
-            Cosmos Watch
+            Stella Eye
           </div>
           <div style={{ fontSize: 11, color: '#8892b0', letterSpacing: '0.06em', marginTop: -1 }}>
             NASA Space Event Predictor
