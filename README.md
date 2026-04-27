@@ -1,4 +1,4 @@
-# Cosmos Watch
+# Stella Eye
 
 An interactive 3D space-event tracker built with React, Three.js, and the NASA public APIs. Spin a textured Earth globe and explore upcoming meteor showers, eclipses, near-Earth asteroid flybys, aurora events, and planetary oppositions — all plotted as glowing markers in real time.
 
